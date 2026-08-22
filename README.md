@@ -119,7 +119,7 @@ CRM CSV upload becomes a secure analytics terminal with revenue KPIs, regional h
 **Technical Proof**  
 `Polars` · `DuckDB` · `Streamlit` · `Plotly` · 200K-row performance benchmark · SHA-256 login gate
 
-[Repository](https://github.com/Ali-datasmith/Sales-Intel-Dashboard) · [Demo Video](https://youtu.be/j4qpUIL95nU) · [Live Demo](https://sales-intel-dashboard-56kzx3cgrz23fdtbizputa.streamlit.app/)
+[Repository](https://github.com/Ali-datasmith/Sales-Intel-Dashboard) · [Demo Video](https://github.com/user-attachments/assets/45a1a82c-d42c-4f21-b5f7-0b727321255f) · [Live Demo](https://sales-intel-dashboard-56kzx3cgrz23fdtbizputa.streamlit.app/)
 
 ---
 

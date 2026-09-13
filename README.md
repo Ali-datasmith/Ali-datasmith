@@ -102,7 +102,7 @@ Automated data quality scoring, anomaly detection, issue severity ranking, and o
 **Technical Proof**  
 `Streamlit` · `Polars` · `DuckDB` · `Plotly` · Weighted 4-dimension quality scoring · Glassmorphic enterprise UI
 
-[Repository](https://github.com/Ali-datasmith/Data-Quality-Auditor) · [Demo Video](https://www.youtube.com/watch?v=vxaz9obO7jk)
+[Repository](https://github.com/Ali-datasmith/Data-Quality-Auditor) · [Demo Video](https://github.com/user-attachments/assets/8a2eda4f-cd14-456d-868e-8458246a1a5c)· [Live Demo](https://data-quality-auditor-8wqy6ey8aokiekvndprybb.streamlit.app/)
 
 ---
 
@@ -136,7 +136,7 @@ Multi-signal risk fusion with a dark command-center map, external intelligence m
 **Technical Proof**  
 `DuckDB GEOMETRY` · `H3` · `Polars` · `Pydantic v2` · `Gemini 3.5 Flash` · `Folium` · 37 passing tests · CI
 
-[Repository](https://github.com/Ali-datasmith/subsea-infrastructure-and-cloud-risk-engine) · [Demo Video](https://github.com/user-attachments/assets/041994cd-3658-4ca6-86b7-540aca5f0137)
+[Repository](https://github.com/Ali-datasmith/subsea-infrastructure-and-cloud-risk-engine) · [Demo Video](https://github.com/user-attachments/assets/041994cd-3658-4ca6-86b7-540aca5f0137) · [Live Demo](https://subsea-infrastructure-and-cloud-risk-engine-nshncut8nzayor62wd.streamlit.app/)
 
 ---
 
